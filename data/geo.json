@@ -1,8 +1,8 @@
 {
- "version": 2,
+ "version": 4,
  "title": "글로벌 지정학 레이더",
- "generatedAt": "2026-11-25T14:30:00Z",
- "nextUpdate": "2026-11-29T21:47:00Z",
+ "generatedAt": "2026-12-13T23:00:00Z",
+ "nextUpdate": "2026-12-20T21:47:00Z",
  "method": {
   "summary": "위험 지수(0–100)는 공개 자료 기반의 주간 편집 판단 점수(공식 통계 아님). 5개 구성요소의 가중합으로 산출하며 구성 내역 공개. 글로벌 지수는 한국 관점 핵심 4개 지역 점수의 가중 평균.",
   "dimensions": [
@@ -165,7 +165,7 @@
    "sub": "북한 · 중국 · 대만 · 일본",
    "weight": 0.35,
    "tier": 1,
-   "why": "안보 직접 위협, 최대 교역국 중국"
+   "why": "안보 직접 위협, 최대 교역국 중국, 대만해협 반도체 공급망"
   },
   {
    "id": "me",
@@ -173,7 +173,7 @@
    "sub": "이란 · 호르무즈 · 이스라엘 · 사우디",
    "weight": 0.3,
    "tier": 1,
-   "why": "원유·LNG 도입의 핵심 경로"
+   "why": "원유·LNG 도입 핵심 경로, 유가·물가 직결"
   },
   {
    "id": "eu",
@@ -181,7 +181,7 @@
    "sub": "우크라이나 전쟁 · 흑해 · EU",
    "weight": 0.2,
    "tier": 1,
-   "why": "북러 군사협력, 방산 수출, 곡물·가스"
+   "why": "북·러 군사협력, 방산 수출, 곡물·가스 가격"
   },
   {
    "id": "am",
@@ -189,7 +189,7 @@
    "sub": "백악관 정책 · 관세 · 중간선거",
    "weight": 0.15,
    "tier": 1,
-   "why": "동맹·관세·금리 경로를 결정"
+   "why": "동맹·관세·금리 경로 결정, 대미 수출 직결"
   },
   {
    "id": "sa",
@@ -2273,7 +2273,7 @@
     {
      "region": "me",
      "dir": "up",
-     "text": "미 게쉼섬 타격, 이란의 바레인·쿠웨이트 공격, 호르무즈 공격 전쟁 이후 최고 수준, 11/23 기뢰 피격 주장"
+     "text": "미 게쉼섬 타격, 이란의 바레인·쿠웨이트 공격, 11/23 호르무즈 기뢰 피격 주장. 유가는 오히려 8월 말 이후 최저"
     },
     {
      "region": "ea",
@@ -2287,8 +2287,8 @@
     },
     {
      "region": "am",
-     "dir": "flat",
-     "text": "3자회담 자평, 민주당은 대중·대러 강경 주문"
+     "dir": "up",
+     "text": "11/25 301조 과잉생산 관세 14개국 제안(한국 포함, 세율 미공개). 12/11 예산 시한 대치 지속"
     },
     {
      "region": "af",
@@ -2786,7 +2786,7 @@
      ]
     }
    ],
-   "title": "걸프 재격화·미 관세 압박 속 중동 위험 92점, 미·중·러 3자회담은 상징적 선언에 그침",
+   "title": "걸프 재격화·미 301조 관세 압박 확대, 미·중·러 3자회담은 상징적 선언에 그침",
    "expertViews": [
     {
      "who": "Daniel Byman",
@@ -4313,48 +4313,78 @@
  ],
  "upcoming": [
   {
-   "date": "2026-11-29",
-   "title": "OPEC+ 장관회의",
-   "region": "me",
-   "kind": "에너지",
-   "note": "2027년 생산 정책 결정"
-  },
-  {
-   "date": "2026-11-30",
-   "title": "러-우 대규모 포로교환",
-   "region": "eu",
-   "kind": "휴전",
-   "note": "크렘린 \"최종 준비 단계\", 날짜 미정",
-   "tentative": true
-  },
-  {
-   "date": "2026-12-06",
-   "title": "아이젠코트 조각 시한(28일)",
-   "region": "me",
-   "kind": "정치",
-   "note": "11/8 위임 기준 추정, 14일 연장 가능",
-   "tentative": true
-  },
-  {
-   "date": "2026-12-11",
-   "title": "미 정부 예산 시한",
-   "region": "am",
-   "kind": "정치",
-   "note": "민주당, 전쟁 예산 차단 예고"
-  },
-  {
    "date": "2026-12-14",
    "title": "G20 마이애미 정상회의",
    "region": "am",
    "kind": "정치",
-   "note": "12/14–15, 추가 무역 합의 가능성"
+   "note": "12/14–15, 추가 무역 합의 가능성",
+   "why": "2008년 이후 첫 미국 개최, 추가 무역 합의·관세 협상 무대"
+  },
+  {
+   "date": "2026-12-15",
+   "title": "러·우 포로 3,404명 교환 (벨라루스)",
+   "region": "eu",
+   "kind": "휴전",
+   "note": "12/15~16 잠정",
+   "tentative": true,
+   "why": "전쟁 중 최대 규모, 연말 휴전 신뢰 가늠자"
+  },
+  {
+   "date": "2026-12-27",
+   "title": "세르비아 대선",
+   "region": "eu",
+   "kind": "선거",
+   "note": "날짜 잠정",
+   "tentative": true,
+   "why": "날짜 잠정, 발칸 정세 변수"
+  },
+  {
+   "date": "2026-12-31",
+   "title": "러·우 새해 휴전 (~1/2)",
+   "region": "eu",
+   "kind": "휴전",
+   "note": "12/24~26 성탄 휴전은 검토 중",
+   "why": "단기 휴전 이행이 내년 초 종전 협상 동력 좌우"
+  },
+  {
+   "date": "2027-01-05",
+   "title": "USTR 301조 서면 의견 마감",
+   "region": "am",
+   "kind": "통상",
+   "note": "한국 정부·업계 의견 제출",
+   "why": "15% 유지 논리 제시 기회, 반도체 투자 협의와 연계"
+  },
+  {
+   "date": "2027-01-06",
+   "title": "러·우 정교회 성탄 휴전 (~1/8)",
+   "region": "eu",
+   "kind": "휴전",
+   "note": "",
+   "why": "두 번째 휴전, 연장 여부 주목"
   },
   {
    "date": "2027-01-10",
    "title": "미·중 관세 휴전·희토류 유예 만료",
    "region": "ea",
    "kind": "공급망",
-   "note": "11/9 2개월 연장분"
+   "note": "11/9 2개월 연장분",
+   "why": "연장 실패 시 미·중 관세·희토류 통제 재개, 한국 공급망 직격"
+  },
+  {
+   "date": "2027-01-25",
+   "title": "USTR 301조 과잉생산 관세 청문회",
+   "region": "am",
+   "kind": "통상",
+   "note": "이후 1월 부과 가능",
+   "why": "한국 15% 유지 또는 25% 인상의 분기점, 반도체 투자 협의 연계"
+  },
+  {
+   "date": "2027-03-19",
+   "title": "미 임시예산 만료",
+   "region": "am",
+   "kind": "정치",
+   "note": "12/12 서명, 이란 전쟁 예산 미포함",
+   "why": "전쟁 예산·국방예산 제한 대치 재연 가능"
   }
  ],
  "themes": {
@@ -4627,50 +4657,53 @@
      "v": 89.37,
      "src": "r44",
      "note": "11/23(월) 종가, 8/31 이후 최저 (Reuters 확인)"
+    },
+    {
+     "d": "2026-11-27",
+     "v": 95.44,
+     "src": "r63",
+     "note": "1월물, 11월 첫 주간 상승(+3.1%). 2월물 $90.84"
+    },
+    {
+     "d": "2026-12-04",
+     "v": 91.63,
+     "src": "r72",
+     "note": "2월물 기준(1월물 11/30 만기), 주간 약 -4%"
+    },
+    {
+     "d": "2026-12-11",
+     "v": 84.77,
+     "src": "r84",
+     "note": "2월물, 8/7 이후 최저, 주간 -7.5%"
     }
    ],
    "kpis": [
     {
      "label": "브렌트",
-     "value": "$89.37",
-     "sub": "11/23 종가 · 8월 말 이후 최저 (11/20 $92.57)",
-     "src": "r39",
+     "value": "$84.77",
+     "sub": "12/11 종가(2월물) · 8월 이후 최저",
+     "src": "r84",
      "tone": "warn"
     },
     {
-     "label": "호르무즈 통항",
-     "value": "-65%",
-     "sub": "11/13 UKMTO · 전쟁 전 대비, 7일 입·출항 308회",
-     "src": "s32",
-     "tone": "crit",
-     "pct": 35
-    },
-    {
-     "label": "호르무즈 일대 공격",
-     "value": "10월 31건",
-     "sub": "11/18까지 19건 · 전쟁 이후 최고 (UKMTO)",
-     "src": "s48",
-     "tone": "crit"
-    },
-    {
-     "label": "미 전략비축유",
-     "value": "1982년 이후 최저",
-     "sub": "방출 지속, DPA 발동",
-     "src": "s2",
+     "label": "OPEC+ 2027년 생산",
+     "value": "6월로 연기",
+     "sub": "11/29 결정 · 2027/6/6 장관회의",
+     "src": "r65",
      "tone": "warn"
     },
     {
-     "label": "독일 가스 저장률",
-     "value": "61.17%",
-     "sub": "10/31 · 11/1 목표 80%",
-     "src": "s18",
+     "label": "걸프 원유 수출",
+     "value": "2,520만 b/d",
+     "sub": "12월 첫 주 · 골드만삭스 추정",
+     "src": "r85",
      "tone": "warn"
     },
     {
-     "label": "우크라 오데사권 곡물 수출능력",
-     "value": "-1/3",
-     "sub": "다뉴브 우회 운임 3배",
-     "src": "s3",
+     "label": "러시아 정제능력",
+     "value": "약 -30%",
+     "sub": "11/10 기준, 우크라 드론 타격 (ISW·Reuters)",
+     "src": "r61",
      "tone": "warn"
     }
    ]
@@ -6323,6 +6356,798 @@
     "me"
    ],
    "takeaway": "브렌트 11/23 종가 $89.37(전일 대비 -3.46%), 8월 말 이후 첫 $89 하회. 11/20 종가 $92.57 재확인."
+  },
+  {
+   "authors": null,
+   "figures": null,
+   "note": null,
+   "checked": "2026-11-25",
+   "id": "r45",
+   "publisher": "Al Jazeera (Reuters)",
+   "title": "Israel's Eisenkot secures first coalition partner in bid to form government",
+   "url": "https://www.aljazeera.com/news/2026/11/25/israels-eisenkot-secures-first-coalition-partner-in-bid-to-form-government",
+   "date": "2026-11-25",
+   "type": "news",
+   "tier": "C",
+   "regions": [
+    "me"
+   ],
+   "takeaway": "아이젠코트(야샤르 21석), 리베르만 이스라엘베이테이누(7석)와 첫 연정 합의. 연합 48석, 리쿠드 블록 53석, 아랍계 19석. 12/6 시한(14일 연장 가능), 실패 시 네타냐후에 기회. 민주당(8석)은 협상 중단."
+  },
+  {
+   "authors": null,
+   "figures": null,
+   "note": null,
+   "checked": "2026-11-25",
+   "id": "r46",
+   "publisher": "Al Jazeera",
+   "title": "Israel's president picks Eisenkot over Netanyahu to form next government",
+   "url": "https://www.aljazeera.com/news/2026/11/7/israels-president-picks-eisenkot-over-netanyahu-to-form-next-government",
+   "date": "2026-11-07",
+   "type": "news",
+   "tier": "C",
+   "regions": [
+    "me"
+   ],
+   "takeaway": "10/27 총선: 아이젠코트 연합 48석, 네타냐후 블록 53석, 아랍계 역대 최다 19석. 헤르초그 대통령, 아이젠코트에 조각권 부여(지지 67 대 46). 61석 필요, 실패 시 90일 내 재선거."
+  },
+  {
+   "authors": "Jay Ganglani",
+   "figures": null,
+   "note": null,
+   "checked": "2026-11-25",
+   "id": "r47",
+   "publisher": "Fortune",
+   "title": "Why Xi's brief APEC handshake with Takaichi reflects a frozen China-Japan relationship",
+   "url": "https://fortune.com/2026/11/24/takaichi-xi-apec-handshake-china-japan-tensions/",
+   "date": "2026-11-24",
+   "type": "news",
+   "tier": "C",
+   "regions": [
+    "ea"
+   ],
+   "takeaway": "APEC 선전에서 시진핑-다카이치 악수만, 공식 회담 없음. 2025년 11월 대만 유사시 자위대 발언 이후 관계 동결 지속. 다카이치, 11/18 푸틴과 회담. 2025년 중·일 교역 약 3,040억 달러."
+  },
+  {
+   "authors": "Gavin Blackburn",
+   "figures": null,
+   "note": null,
+   "checked": "2026-11-25",
+   "id": "r48",
+   "publisher": "Euronews",
+   "title": "North Korea's leader highlights 'sovereignty' after rebuffing Trump offer for talks",
+   "url": "https://www.euronews.com/2026/11/23/north-koreas-leader-highlights-sovereignty-after-rebuffing-trump-offer-for-talks",
+   "date": "2026-11-23",
+   "type": "news",
+   "tier": "C",
+   "regions": [
+    "ea"
+   ],
+   "takeaway": "트럼프의 APEC 계기 김정은 회동 시도 불발. 김정은, 러시아 등 신임 대사 신임장 직접 접수(이례적). \"패권·팽창 추구 안 함\", 주권·안보 수호하며 대외관계 확대 언급(KCNA)."
+  },
+  {
+   "authors": "Colin Zwirko",
+   "figures": null,
+   "note": null,
+   "checked": "2026-11-25",
+   "id": "r49",
+   "publisher": "NK News",
+   "title": "Kim Jong Un slams 'enemy' naval activities amid Trump's calls to meet in China",
+   "url": "https://www.nknews.org/2026/11/kim-jong-un-slams-enemy-naval-activities-amid-trumps-calls-to-meet-in-china/",
+   "date": "2026-11-19",
+   "type": "news",
+   "tier": "C",
+   "regions": [
+    "ea"
+   ],
+   "takeaway": "김정은, 11/18 동해상 \"사악한 적들\"의 해군 활동 비난(KCNA). 11/17–18 함경남도 김정숙해군대학 등 현지지도. 같은 주 트럼프의 회동 제안에는 무응답."
+  },
+  {
+   "authors": null,
+   "figures": null,
+   "note": "상시 갱신 페이지로 발행일 표시 없음",
+   "checked": "2026-11-25",
+   "id": "r50",
+   "publisher": "Control Risks",
+   "title": "Geopolitical calendar",
+   "url": "https://www.controlrisks.com/our-thinking/geopolitical-calendar",
+   "date": null,
+   "type": "thinktank",
+   "tier": "B",
+   "regions": [
+    "am",
+    "eu",
+    "me",
+    "ea"
+   ],
+   "takeaway": "12/1 영국 G20 의장국 인수, 12/14–15 G20 마이애미 정상회의(2008년 이후 첫 미국 개최), 2027/1/1 미국 G7 의장국, 1/16 나이지리아 총선."
+  },
+  {
+   "authors": null,
+   "figures": null,
+   "note": "PDF에 발행일 표시 없음(10월 데이터 기준)",
+   "checked": "2026-11-25",
+   "id": "r51",
+   "publisher": "J.P. Morgan Wealth Management",
+   "title": "Outlook 2027: The Price of Progress",
+   "url": "https://www.jpmorgan.com/content/dam/jpmorgan/documents/wealth-management/outlook-2027.pdf",
+   "date": null,
+   "type": "ib",
+   "tier": "B",
+   "regions": [
+    "me",
+    "am"
+   ],
+   "takeaway": "2026년 이란 분쟁과 호르무즈 봉쇄로 원유 90% 급등, 국방 재고·에너지 흐름 압박. 미 10년물 약 5%. 비용은 관세·세금·인플레·고금리로 분담될 것이라는 진단."
+  },
+  {
+   "authors": null,
+   "figures": null,
+   "note": "상시 갱신 페이지로 발행일 표시 없음",
+   "checked": "2026-11-25",
+   "id": "r52",
+   "publisher": "IFES ElectionGuide",
+   "title": "Upcoming Elections in Six Months",
+   "url": "https://www.electionguide.org/elections/type/upcoming/",
+   "date": null,
+   "type": "data",
+   "tier": "B",
+   "regions": [
+    "eu",
+    "am"
+   ],
+   "takeaway": "11/29 스페인 조기총선(상·하원), 11/29 스위스 국민투표, 12/27 세르비아 대선(잠정), 2027/1/16 나이지리아 총선."
+  },
+  {
+   "authors": null,
+   "figures": null,
+   "note": "위키 문서, 날짜 확인용 보조 출처",
+   "checked": "2026-11-25",
+   "id": "r53",
+   "publisher": "Wikipedia",
+   "title": "2026 Taiwanese local elections",
+   "url": "https://en.wikipedia.org/wiki/2026_Taiwanese_local_elections",
+   "date": null,
+   "type": "blog",
+   "tier": "D",
+   "regions": [
+    "ea"
+   ],
+   "takeaway": "11/28 대만 지방선거, 6개 직할시·16개 현시 단체장 등 11,051명 선출, 유권자 약 1,965만. 2028년 총통선거 전초전, 민진당은 입법원 과반 상실."
+  },
+  {
+   "authors": null,
+   "figures": null,
+   "note": "Reuters 공동 기사",
+   "checked": "2026-11-29",
+   "id": "r54",
+   "publisher": "Al Jazeera",
+   "title": "Taiwan opposition party wins re-election in Taipei mayoral race",
+   "url": "https://www.aljazeera.com/news/2026/11/28/taiwan-opposition-party-wins-re-election-in-taipei-mayoral-race",
+   "date": "2026-11-28",
+   "type": "news",
+   "tier": "C",
+   "regions": [
+    "ea"
+   ],
+   "takeaway": "11/28 대만 지방선거, 국민당 장완안 타이베이 시장 재선. 민진당은 타이중·타이난·가오슝 우세, 국민당은 신베이·타오위안 우세."
+  },
+  {
+   "authors": null,
+   "figures": null,
+   "note": "AI 번역 기사 표기, 민진당 타이베이 후보명이 알자지라와 다름",
+   "checked": "2026-11-29",
+   "id": "r55",
+   "publisher": "SBS News",
+   "title": "Taiwan's Opposition KMT Wins Narrow 11-10 Victory in Local Elections as Ruling DPP Makes Gains",
+   "url": "https://news.sbs.co.kr/english/article.do?news_id=N1008868125",
+   "date": "2026-11-29",
+   "type": "news",
+   "tier": "C",
+   "regions": [
+    "ea"
+   ],
+   "takeaway": "22개 시·현 중 국민당 11, 민진당 10. 6대 직할시는 3 대 3. 타이베이 장완안 53.7%."
+  },
+  {
+   "authors": null,
+   "figures": null,
+   "note": null,
+   "checked": "2026-11-29",
+   "id": "r56",
+   "publisher": "Euronews (AP·KCNA 인용)",
+   "title": "North Korea's Kim vows to build more nuclear weapons after ignoring Trump's overture",
+   "url": "https://www.euronews.com/2026/11/26/north-koreas-kim-vows-to-build-more-nuclear-weapons-after-ignoring-trumps-overture",
+   "date": "2026-11-26",
+   "type": "news",
+   "tier": "C",
+   "regions": [
+    "ea"
+   ],
+   "takeaway": "김정은 11/25 핵물질 생산공장 2곳 시찰, 저위력 전술핵 시급 배치 주문. IAEA 그로시 '영변 농축시설 확장은 심각한 우려'. 트럼프 회동 제안 무응답."
+  },
+  {
+   "authors": null,
+   "figures": null,
+   "note": null,
+   "checked": "2026-11-29",
+   "id": "r57",
+   "publisher": "Seoul Economic Daily",
+   "title": "U.S. Targets Korea's Chip Buildout, Warns of 25% Tariff",
+   "url": "https://en.sedaily.com/world/2026/11/26/us-sets-15-percent-tariff-on-korea-warns-of-25-percent-if",
+   "date": "2026-11-26",
+   "type": "news",
+   "tier": "C",
+   "regions": [
+    "am",
+    "ea"
+   ],
+   "takeaway": "USTR 관보 공고: 14개국 과잉생산 301조 관세, 한국 15%(협의 불충분 시 25%), 중국 20%(40%까지). 호남 반도체 클러스터(800조 원) 명시. 1/25 청문회, 1월 부과 가능."
+  },
+  {
+   "authors": null,
+   "figures": null,
+   "note": "본문 미추출, 메타데이터 설명·발행시각(11/26 03:27 UTC) 기준",
+   "checked": "2026-11-29",
+   "id": "r58",
+   "publisher": "The Korea Times (연합뉴스)",
+   "title": "US expected to maintain agreed-upon 15% tariff rate for Korea, issues warning on chips",
+   "url": "https://www.koreatimes.co.kr/foreignaffairs/20261126/us-expected-to-maintain-agreed-upon-15-tariff-rate-for-korea-issues-warning-on-chips",
+   "date": "2026-11-26",
+   "type": "news",
+   "tier": "C",
+   "regions": [
+    "am",
+    "ea"
+   ],
+   "takeaway": "과잉생산 관세 발표, 한국은 합의된 15% 유지 전망, 반도체 경고."
+  },
+  {
+   "authors": null,
+   "figures": null,
+   "note": null,
+   "checked": "2026-11-29",
+   "id": "r59",
+   "publisher": "Euromaidan Press",
+   "title": "Ukraine, Russia could hold largest prisoner exchange of war before winter holidays, Kushner says",
+   "url": "https://euromaidanpress.com/2026/11/26/ukraine-russia-could-hold-largest-prisoner-exchange-of-war/",
+   "date": "2026-11-26",
+   "type": "news",
+   "tier": "C",
+   "regions": [
+    "eu"
+   ],
+   "takeaway": "쿠슈너 '전쟁 중 최대 규모 포로교환, 연말 휴가 전 시행'. 부다노프 '11월 말~12월 초', 성탄 전 우·러·미·유럽 4자 회담 희망."
+  },
+  {
+   "authors": null,
+   "figures": null,
+   "note": "중국 국영통신, 인터팩스-우크라이나 재인용",
+   "checked": "2026-11-29",
+   "id": "r60",
+   "publisher": "Xinhua",
+   "title": "Ukraine says major prisoner swap with Russia could begin as early as late November",
+   "url": "https://english.news.cn/europe/20261126/0da4795d37ce4faca330640e6edf76a3/c.html",
+   "date": "2026-11-26",
+   "type": "news",
+   "tier": "C",
+   "regions": [
+    "eu"
+   ],
+   "takeaway": "부다노프(대통령실장) 11/25: 약 1,000명 단계적 교환, 11월 말~12월 초 시작 가능."
+  },
+  {
+   "authors": null,
+   "figures": null,
+   "note": null,
+   "checked": "2026-11-29",
+   "id": "r61",
+   "publisher": "ISW·Critical Threats",
+   "title": "Russian Offensive Campaign Assessment, November 28, 2026",
+   "url": "https://www.criticalthreats.org/analysis/russian-offensive-campaign-assessment-november-28-2026",
+   "date": "2026-11-28",
+   "type": "thinktank",
+   "tier": "B",
+   "regions": [
+    "eu"
+   ],
+   "takeaway": "우크라, 노보샤흐틴스크 정유소 등 타격. Reuters 인용 러 정제능력 약 30%(11/10)·원유 처리 약 45%(11/20) 감소. 11/28 양측 진격 없음. 러 지방 고위직 연쇄 체포."
+  },
+  {
+   "authors": null,
+   "figures": null,
+   "note": "라이브 블로그, 최종 갱신 11/29",
+   "checked": "2026-11-29",
+   "id": "r62",
+   "publisher": "ABC News (Good Morning America)",
+   "title": "Iran live updates: Strait of Hormuz closed until US accepts terms, army chief says",
+   "url": "https://www.goodmorningamerica.com/news/live-updates/iran-live-updates-tehran-strait-hormuz-safe-demands-138369648",
+   "date": "2026-11-29",
+   "type": "news",
+   "tier": "C",
+   "regions": [
+    "me"
+   ],
+   "takeaway": "11/27 CENTCOM, 봉쇄 돌파 시도 팔라우 선적 퍼시픽 아처호 정밀탄으로 무력화. 11/26 쿠웨이트, 이탈리아인 2명 사망 공격을 이란 소행 지목(이란 부인). 이란군 총사령관 '미국이 조건 수용 전까지 해협 폐쇄', CENTCOM은 부인."
+  },
+  {
+   "authors": null,
+   "figures": null,
+   "note": null,
+   "checked": "2026-11-29",
+   "id": "r63",
+   "publisher": "FinanceFeeds",
+   "title": "Brent Crude Price $95.44: OPEC+ Sets 2027 Quotas Sunday",
+   "url": "https://financefeeds.com/brent-crude-oil-price-95-44-saturday-day-before-opec-plus-2027-quotas-bull-98-bear-92-57/",
+   "date": "2026-11-28",
+   "type": "news",
+   "tier": "C",
+   "regions": [
+    "me"
+   ],
+   "takeaway": "브렌트 1월물 11/27 $95.44 마감(-1.2%), 주간 +3.1%. 2월물 $90.84. 1월물 11/30 만기."
+  },
+  {
+   "authors": null,
+   "figures": null,
+   "note": null,
+   "checked": "2026-11-29",
+   "id": "r64",
+   "publisher": "International Business Times AU",
+   "title": "Oil Prices Today: Brent Slips To $95 On Friday But Snaps Losing Streak With First Weekly Gain Of November",
+   "url": "https://www.ibtimes.com.au/oil-prices-brent-weekly-gain-middle-east-attacks-opec-1879508",
+   "date": "2026-11-28",
+   "type": "news",
+   "tier": "C",
+   "regions": [
+    "me"
+   ],
+   "takeaway": "브렌트 $95.44, 11월 첫 주간 상승. 라스타누라 사건 뒤 수요일 $94.61, 장중 $98 근접."
+  },
+  {
+   "authors": null,
+   "figures": null,
+   "note": null,
+   "checked": "2026-11-29",
+   "id": "r65",
+   "publisher": "SEE News (이라크 국영 INA 인용)",
+   "title": "OPEC+ Postpones Decision on 2027 Oil Production Levels Until June",
+   "url": "https://see.news/opec-postpones-decision-on-2027-oil-production-levels-until-june",
+   "date": "2026-11-29",
+   "type": "news",
+   "tier": "C",
+   "regions": [
+    "me"
+   ],
+   "takeaway": "OPEC+ 11/29, 2027년 생산 수준 결정을 2027/6/6 장관회의로 연기. 최대지속가능능력(MSC) 평가를 기준으로 승인, 협의는 2027년 3월 말까지 연장."
+  },
+  {
+   "authors": null,
+   "figures": null,
+   "note": "에너지 업계지(Tom Kool)",
+   "checked": "2026-11-29",
+   "id": "r66",
+   "publisher": "OilPrice.com",
+   "title": "The Oil Glut Everyone Expected Is Looking Increasingly Elusive",
+   "url": "https://oilprice.com/Energy/Crude-Oil/The-Oil-Glut-Everyone-Expected-Is-Looking-Increasingly-Elusive.html",
+   "date": "2026-11-27",
+   "type": "news",
+   "tier": "C",
+   "regions": [
+    "me"
+   ],
+   "takeaway": "후티의 사우디 지잔·라스타누라 정유시설 타격 주장(사우디 미확인)과 실물 수급 경색으로 브렌트 $96 반등, 두바이·북해 현물 $100 근접. 공급 과잉 전망 약화."
+  },
+  {
+   "authors": null,
+   "figures": null,
+   "note": "초반 개표 라이브 블로그, 최종 결과 아님",
+   "checked": "2026-11-29",
+   "id": "r67",
+   "publisher": "Antigua News",
+   "title": "Spain election live: PP and Vox above majority mark in early count",
+   "url": "https://antigua.news/on-live/spain-general-election-2026-live-results",
+   "date": "2026-11-29",
+   "type": "blog",
+   "tier": "D",
+   "regions": [
+    "eu"
+   ],
+   "takeaway": "개표 26.29% 기준 PP 131, PSOE 115, Vox 48. PP+Vox 179석으로 과반(176) 상회."
+  },
+  {
+   "authors": null,
+   "figures": null,
+   "note": null,
+   "checked": "2026-12-06",
+   "id": "r68",
+   "publisher": "Al Jazeera",
+   "title": "Eisenkot says Israel emergency government clinched, ousting Netanyahu",
+   "url": "https://www.aljazeera.com/news/2026/12/6/eisenkot-secures-agreement-to-form-government-in-israel",
+   "date": "2026-12-06",
+   "type": "news",
+   "tier": "C",
+   "regions": [
+    "me"
+   ],
+   "takeaway": "아이젠코트, 12/6 시한 전 비상정부 구성 발표. 확인된 지지 46석, UTJ 7석 입장 불확실. 1주 내 신임투표."
+  },
+  {
+   "authors": null,
+   "figures": null,
+   "note": null,
+   "checked": "2026-12-06",
+   "id": "r69",
+   "publisher": "Al Jazeera",
+   "title": "Israel's Eisenkot reaches coalition deal with Naftali Bennett, Yair Lapid",
+   "url": "https://www.aljazeera.com/news/2026/12/1/israels-eisenkot-reaches-coalition-deal-with-naftali-bennett-yair-lapid",
+   "date": "2026-12-01",
+   "type": "news",
+   "tier": "C",
+   "regions": [
+    "me"
+   ],
+   "takeaway": "아이젠코트, 베넷·라피드·리베르만·민주당과 연정 합의. 과반 61석에는 미달."
+  },
+  {
+   "authors": null,
+   "figures": null,
+   "note": "라이브 블로그, 최종 갱신 12/5",
+   "checked": "2026-12-06",
+   "id": "r70",
+   "publisher": "ABC News",
+   "title": "Iran live updates: Initial indications F-16 went down due to friendly fire, sources say",
+   "url": "https://abcnews.com/International/live-updates/iran-live-updates-centcom-claims-strike-iranian-minelaying/?id=138525913",
+   "date": "2026-12-05",
+   "type": "news",
+   "tier": "C",
+   "regions": [
+    "me"
+   ],
+   "takeaway": "미 F-16 12/4 호르무즈 해협 추락, 조종사 구조. 초기 정황은 아군 오인사격, CENTCOM 조사 중. UKMTO, 이틀간 푸자이라 인근 선박 최소 4척 공격. 아락치 '또 다른 전쟁에 대비'."
+  },
+  {
+   "authors": null,
+   "figures": null,
+   "note": "이란 반체제 성향 매체",
+   "checked": "2026-12-06",
+   "id": "r71",
+   "publisher": "Iran International",
+   "title": "Iran International live blog (Dec 5)",
+   "url": "https://www.iranintl.com/en/liveblog/202612032147",
+   "date": "2026-12-05",
+   "type": "news",
+   "tier": "C",
+   "regions": [
+    "me"
+   ],
+   "takeaway": "IRGC '미국이 다시 군사행동 시 더 가혹한 대응'(자바니). IRGC 유조선 3척 기뢰 피격 주장(미확인). 파키스탄, 이슬라마바드 협상 재제안."
+  },
+  {
+   "authors": null,
+   "figures": null,
+   "note": null,
+   "checked": "2026-12-06",
+   "id": "r72",
+   "publisher": "Upstox",
+   "title": "Crude oil prices drop below $92/bbl",
+   "url": "https://upstox.com/news/market-news/commodities/crude-oil-prices-drop-below-92-bbl-comex-gold-rallies-5-over-the-week-silver-also-surges-key-details/article-204530/",
+   "date": "2026-12-05",
+   "type": "news",
+   "tier": "C",
+   "regions": [
+    "me"
+   ],
+   "takeaway": "브렌트 2월물 12/4 $91.63, 주간 -3.99%. 미 원유 재고 330만 배럴 증가. 11월 걸프 수출 전쟁 전 80% 이상 회복(Reuters)."
+  },
+  {
+   "authors": null,
+   "figures": null,
+   "note": null,
+   "checked": "2026-12-06",
+   "id": "r73",
+   "publisher": "Al Jazeera (Reuters)",
+   "title": "China's Xi hosts North Korea's Kim for talks in first state visit",
+   "url": "https://www.aljazeera.com/news/2026/12/1/north-korean-leader-kim-travels-to-china-for-first-state-visit",
+   "date": "2026-12-01",
+   "type": "news",
+   "tier": "C",
+   "regions": [
+    "ea"
+   ],
+   "takeaway": "김정은 12/1 베이징 도착, 시진핑과 회담. 1982년 김일성 이후 북한 지도자 첫 국빈방문, 2018년 이후 7번째 방중."
+  },
+  {
+   "authors": null,
+   "figures": null,
+   "note": "저자 Sydney Seiler (CSIS Korea Chair)",
+   "checked": "2026-12-06",
+   "id": "r74",
+   "publisher": "Asia Times (CSIS 재게재)",
+   "title": "Kim Jong Un's state visit: China and North Korea together again?",
+   "url": "https://asiatimes.com/2026/12/kim-jong-uns-state-visit-china-and-north-korea-together-again/",
+   "date": "2026-12-04",
+   "type": "thinktank",
+   "tier": "B",
+   "regions": [
+    "ea"
+   ],
+   "takeaway": "CSIS 시일러: 양측 발표문에 핵 문제 언급 없음. 방문 자체가 북한 핵보유국 기정사실화에 기여. 중국 투자로 북한 경제난 해소는 회의적."
+  },
+  {
+   "authors": null,
+   "figures": null,
+   "note": null,
+   "checked": "2026-12-06",
+   "id": "r75",
+   "publisher": "Korea JoongAng Daily",
+   "title": "Gov't, industry to discuss U.S. tariffs targeting excess capacity",
+   "url": "https://www.koreajoongangdaily.com/business/govt-industry-to-discuss-us-tariffs-targeting-excess-capacity/12998890",
+   "date": "2026-12-01",
+   "type": "news",
+   "tier": "C",
+   "regions": [
+    "am",
+    "ea"
+   ],
+   "takeaway": "산업부, 301조 대응 민관 TF 회의. 서면 의견 1/5 마감, 공청회 1/25부터. 한국 합계 15%는 2025년 합의 수준."
+  },
+  {
+   "authors": null,
+   "figures": null,
+   "note": null,
+   "checked": "2026-12-06",
+   "id": "r76",
+   "publisher": "The Korea Times",
+   "title": "Korea challenges US claims of state-led manufacturing overcapacity",
+   "url": "https://www.koreatimes.co.kr/economy/others/20261126/korea-challenges-us-claims-of-state-led-manufacturing-overcapacity",
+   "date": "2026-11-26",
+   "type": "news",
+   "tier": "C",
+   "regions": [
+    "am",
+    "ea"
+   ],
+   "takeaway": "산업부, USTR 과잉설비 판단 반박·15% 상한 방어 방침. USTR은 반도체 클러스터·자동차 지원·석유화학 공급과잉 지목."
+  },
+  {
+   "authors": null,
+   "figures": null,
+   "note": "중국 국영통신, 러시아 측 주장만 수록",
+   "checked": "2026-12-06",
+   "id": "r77",
+   "publisher": "Xinhua",
+   "title": "Russia ready for large-scale prisoner swap, Ukraine falls short on selection: presidential aide",
+   "url": "https://english.news.cn/europe/20261202/35cdb647e90b4540a219b8d1f66b926f/c.html",
+   "date": "2026-12-02",
+   "type": "news",
+   "tier": "C",
+   "regions": [
+    "eu"
+   ],
+   "takeaway": "메딘스키 '1,175 대 1,175 교환 준비, 우크라는 117명만 선정'. 러시아 측 주장."
+  },
+  {
+   "authors": null,
+   "figures": null,
+   "note": null,
+   "checked": "2026-12-06",
+   "id": "r78",
+   "publisher": "UNN",
+   "title": "The Russian side accused Ukraine of delaying a large-scale exchange of prisoners of war",
+   "url": "https://unn.ua/en/news/the-russian-side-accused-ukraine-of-delaying-a-large-scale-exchange-of-prisoners-of-war",
+   "date": "2026-12-02",
+   "type": "news",
+   "tier": "C",
+   "regions": [
+    "eu"
+   ],
+   "takeaway": "러, 우크라 지연 주장. 우크라 포로처우본부(우소우)는 1,500명 이상 송환 추진, 일부 러 승인. 쿠슈너 '연말까지 대규모 교환'."
+  },
+  {
+   "authors": null,
+   "figures": null,
+   "note": null,
+   "checked": "2026-12-13",
+   "id": "r79",
+   "publisher": "Al Jazeera",
+   "title": "Gadi Eisenkot becomes Israel's new prime minister, replacing Netanyahu",
+   "url": "https://www.aljazeera.com/news/2026/12/10/israels-gadi-eisenkot-wins-confidence-vote-ousting-netanyahu-as-pm",
+   "date": "2026-12-10",
+   "type": "news",
+   "tier": "C",
+   "regions": [
+    "me"
+   ],
+   "takeaway": "12/10 크네세트 신임투표 58 대 50(기권 11)으로 아이젠코트 총리 취임. 라암 지지, 조인트리스트 기권. '대이란 공격 재개 시급성 없음'."
+  },
+  {
+   "authors": null,
+   "figures": null,
+   "note": null,
+   "checked": "2026-12-13",
+   "id": "r80",
+   "publisher": "ISW·Critical Threats",
+   "title": "Iran Update: December 12, 2026",
+   "url": "https://www.criticalthreats.org/analysis/iran-update-december-12-2026",
+   "date": "2026-12-12",
+   "type": "thinktank",
+   "tier": "B",
+   "regions": [
+    "me"
+   ],
+   "takeaway": "IRGC 해군, 12/11 오만 하삽 북동쪽 선박 공격 가능성. IRGC 기뢰 피격 주장은 독립 확인 없음. 후티, 아덴 해안경비대 본부 드론 공격. 사우디, 리야드 상공 미사일·드론 요격."
+  },
+  {
+   "authors": null,
+   "figures": null,
+   "note": "라이브 블로그",
+   "checked": "2026-12-13",
+   "id": "r81",
+   "publisher": "Al Jazeera",
+   "title": "Iran war live: IRGC says 5 tankers hit mines; 2 children killed in Yemen",
+   "url": "https://www.aljazeera.com/news/liveblog/2026/12/13/iran-war-live-tehran-says-air-defences-rebuilt-israel-kills-9-in-gaza",
+   "date": "2026-12-13",
+   "type": "news",
+   "tier": "C",
+   "regions": [
+    "me"
+   ],
+   "takeaway": "IRGC '24시간 동안 유조선 5척 기뢰 피격' 주장, CENTCOM 부인."
+  },
+  {
+   "authors": null,
+   "figures": null,
+   "note": "이란 반체제 성향 매체, 페이지 발행일 표시 없음(최신 항목 12/13)",
+   "checked": "2026-12-13",
+   "id": "r82",
+   "publisher": "Iran International",
+   "title": "IRGC says three tankers hit mines as Iran's energy crisis deepens",
+   "url": "https://www.iranintl.com/en/liveblog/202612126297",
+   "date": "2026-12-13",
+   "type": "news",
+   "tier": "C",
+   "regions": [
+    "me"
+   ],
+   "takeaway": "IRGC 유조선 3척 피격 주장(미확인). 이란 에너지난으로 대학 온라인 수업 연장, GDP 5% 위축(의원 발언). 라피드 신임 외무장관 '적을 주저 없이 공격'."
+  },
+  {
+   "authors": null,
+   "figures": null,
+   "note": "라이브 블로그",
+   "checked": "2026-12-13",
+   "id": "r83",
+   "publisher": "Yahoo News",
+   "title": "Government shutdown live updates: Trump signs funding bill, setting up next fight in March",
+   "url": "https://www.yahoo.com/news/politics/live/government-shutdown-live-updates-congress-struggles-to-reach-a-deal-with-2-days-left-before-funding-lapses-170327490.html",
+   "date": "2026-12-12",
+   "type": "news",
+   "tier": "C",
+   "regions": [
+    "am"
+   ],
+   "takeaway": "트럼프 12/12 임시예산 서명, 3/19까지 대부분 부처 예산. 상원 82-14, 하원 344-74. 이란 전쟁 예산 미포함, 민주당은 국방예산에 전쟁 제한 요구."
+  },
+  {
+   "authors": null,
+   "figures": null,
+   "note": null,
+   "checked": "2026-12-13",
+   "id": "r84",
+   "publisher": "FinanceFeeds",
+   "title": "Oil Price Today: Brent $84.77, Lowest Settle Since August",
+   "url": "https://financefeeds.com/oil-price-today-brent-84-77-sunday-futures-reopen-lowest-settle-since-august-bull-90-bear-79/",
+   "date": "2026-12-13",
+   "type": "news",
+   "tier": "C",
+   "regions": [
+    "me"
+   ],
+   "takeaway": "브렌트(2월물) 12/11 $84.77, 하루 -6%, 8/7 이후 최저. 주간 -7.5%. 이스라엘 새 정부의 대이란 공격 신중론, 트럼프 '1월 전 주요 결정 없음'(Axios) 보도."
+  },
+  {
+   "authors": null,
+   "figures": null,
+   "note": "하원 표결 수치는 Startup Fortune 재인용",
+   "checked": "2026-12-13",
+   "id": "r85",
+   "publisher": "Trading and Investment News",
+   "title": "Brent Crude Falls 7% to $84 as Peace Hopes Outrun Gulf Risks, the Lowest Since August",
+   "url": "https://www.tradingandinvestmentnews.co.uk/brent-crude-falls-7-peace-hopes/",
+   "date": "2026-12-11",
+   "type": "news",
+   "tier": "C",
+   "regions": [
+    "me",
+    "am"
+   ],
+   "takeaway": "하원, 12/10 의회 승인 없는 이란 전쟁 제한 결의 213-208 통과(재인용). 걸프 수출 회복(골드만: 12월 첫 주 2,520만 b/d), IEA 2027 공급과잉 전망 하향."
+  },
+  {
+   "authors": null,
+   "figures": null,
+   "note": null,
+   "checked": "2026-12-13",
+   "id": "r86",
+   "publisher": "Al Jazeera",
+   "title": "Russia, Ukraine agree holiday ceasefire: Will it hold?",
+   "url": "https://www.aljazeera.com/news/2026/12/12/russia-ukraine-agree-holiday-ceasefire-will-it-hold",
+   "date": "2026-12-12",
+   "type": "news",
+   "tier": "C",
+   "regions": [
+    "eu"
+   ],
+   "takeaway": "러·우 연말 휴전 2회 합의: 12/31~1/2, 1/6~8. 12/24~26 추가 검토. 포로 3,404명(각 1,702명) 교환, 12/15~16 잠정. 키이우 차량폭탄 4명·자포리자 드론 공격 25명 이상 사망."
+  },
+  {
+   "authors": null,
+   "figures": null,
+   "note": null,
+   "checked": "2026-12-13",
+   "id": "r87",
+   "publisher": "The Kyiv Independent",
+   "title": "Trump, Zelensky announce 'largest' prisoner exchange of Russia's war",
+   "url": "https://kyivindependent.com/trump-zelensky-announce-largest-prisoner-exchange-of-russias-war/",
+   "date": "2026-12-12",
+   "type": "news",
+   "tier": "C",
+   "regions": [
+    "eu"
+   ],
+   "takeaway": "트럼프·젤렌스키 12/11 포로교환 확정 발표: 3,404명(각 1,702명), 전쟁 중 최대. 벨라루스 '다음 주 자국 영토서 교환'."
+  },
+  {
+   "authors": null,
+   "figures": null,
+   "note": null,
+   "checked": "2026-12-13",
+   "id": "r88",
+   "publisher": "Kyiv Post",
+   "title": "Kremlin Eyes Early 2027 for Ukraine Peace Talks",
+   "url": "https://www.kyivpost.com/post/92475",
+   "date": "2026-12-09",
+   "type": "news",
+   "tier": "C",
+   "regions": [
+    "eu"
+   ],
+   "takeaway": "페스코프 '연내 또는 내년 초 미 중재 협상 재개 희망', 날짜 미정."
+  },
+  {
+   "authors": null,
+   "figures": null,
+   "note": null,
+   "checked": "2026-12-13",
+   "id": "r89",
+   "publisher": "AEI·ISW",
+   "title": "China & Taiwan Update, December 11, 2026",
+   "url": "https://www.aei.org/commentary/china-taiwan-update-december-11-2026/",
+   "date": "2026-12-11",
+   "type": "thinktank",
+   "tier": "B",
+   "regions": [
+    "ea"
+   ],
+   "takeaway": "중국 연계 해커, AI 해킹 도구로 미 정부망 침투 정황(NYT). 주하이 에어쇼서 무인·대무인 체계 과시. 엔비디아 칩 서버 대중 반출 기소. 중국 엔지니어의 이란 터보제트 부품 생산 지원(Reuters)."
+  },
+  {
+   "authors": null,
+   "figures": null,
+   "note": null,
+   "checked": "2026-12-13",
+   "id": "r90",
+   "publisher": "Taipei Times",
+   "title": "Cabinet updates energy policy, goals with 'nuclear free' removal",
+   "url": "https://www.taipeitimes.com/News/front/archives/2026/12/11/2003869260",
+   "date": "2026-12-11",
+   "type": "news",
+   "tier": "C",
+   "regions": [
+    "ea"
+   ],
+   "takeaway": "대만 행정원 12/10 '비핵 가원' 목표 삭제 법안 의결, 지난달 원전 재가동 찬성 국민투표 반영. 입법원 심의 예정."
   }
  ],
  "excludedSources": [
@@ -6375,6 +7200,66 @@
    "url": "https://political.org/2026/11/25/iran-says-two-more-tankers-hit-mines-in-strait-of-hormuz-warns-ships-to-coordinate-passage/",
    "publisher": "Political.org",
    "reason": "원출처 미표기(이란 국영매체 재인용), 단독 수치"
+  },
+  {
+   "url": "https://www.archyde.com/opec-sets-june-6-2027-deadline-for-2027-baselines-after-capacity-review-stalls/",
+   "publisher": "Archyde",
+   "reason": "접속 실패"
+  },
+  {
+   "url": "https://www.usnews.com/news/business/articles/2026-11-29/major-opec-members-end-meeting-without-disclosing-2027-production-targets",
+   "publisher": "US News (Reuters)",
+   "reason": "접속 실패"
+  },
+  {
+   "url": "https://www.crisisgroup.org/trigger-list/iran-usisrael-trigger-list/flashpoints/strait-hormuz",
+   "publisher": "Crisis Group",
+   "reason": "접속 실패"
+  },
+  {
+   "url": "https://www.nbcnews.com/world/asia/north-korea-kim-jong-un-presses-wider-nuclear-deployment-rcna611419",
+   "publisher": "NBC News",
+   "reason": "robots 차단"
+  },
+  {
+   "url": "https://japantimes.co.jp/news/2026/11/28/asia-pacific/politics/seoul-north-korea-kim-visit-china",
+   "publisher": "The Japan Times",
+   "reason": "접속 실패"
+  },
+  {
+   "url": "https://www.taiwannews.com.tw/news/6482209",
+   "publisher": "Taiwan News",
+   "reason": "접속 실패"
+  },
+  {
+   "url": "https://www.poliwave.com/es/live/general-election-2026",
+   "publisher": "Poliwave",
+   "reason": "확인 시점 개표 결과 없음"
+  },
+  {
+   "url": "https://www.washingtontimes.com/news/2026/dec/1/north-korean-leader-kim-jong-un-meets-xi-jinping-begins-first-state/",
+   "publisher": "Washington Times",
+   "reason": "접속 실패"
+  },
+  {
+   "url": "https://mlq.ai/news/us-proposes-up-to-25-tariff-on-korean-goods-sparing-chips-and-cars/",
+   "publisher": "MLQ.ai",
+   "reason": "접속 실패"
+  },
+  {
+   "url": "https://www.wam.ae/en/article/17k3in1-oil-prices-fall-brent-settles-9294-per-barrel",
+   "publisher": "WAM",
+   "reason": "본문 미제공(사이트 껍데기만)"
+  },
+  {
+   "url": "https://www.cnbc.com/2026/12/11/trump-iran-war-hormuz-oil.html",
+   "publisher": "CNBC",
+   "reason": "접속 실패"
+  },
+  {
+   "url": "https://smallwarsjournal.com/2026/12/12/12-12-26-national-security-and-korean-news-and-commentary",
+   "publisher": "Small Wars Journal",
+   "reason": "리디렉트 반복으로 접속 실패"
   }
  ],
  "forecasts": {
@@ -6414,23 +7299,1257 @@
  },
  "flash": [
   {
-   "date": "2026-11-25",
+   "date": "2026-11-26",
    "region": "am",
-   "title": "미국, 301조 과잉생산 관세 14개국 제안 · 한국 포함",
+   "title": "USTR, 301조 과잉생산 관세안 공고 · 한국 15%, 25% 인상 경고",
    "points": [
-    "중국 추가 20%(일부 품목 합계 45%), 베트남 20%",
-    "한국·일본·EU·대만은 기존 15% 상한과 일관되게 책정 방침, 세율 미공개 · 철강·알루미늄·자동차 제외 전망(서울경제)",
-    "의견수렴·청문회 후 발효, 1월 연기 가능",
-    "미·중 관세휴전(1/10 만료) 시험대"
+    "한국 15%로 기존 합의 상한 유지, 협의·약속 불충분 시 25%",
+    "호남 반도체 클러스터(800조 원)를 과잉설비 사례로 명시",
+    "중국 20%(최대 40%)",
+    "1/25 청문회 뒤 1월 부과 가능"
    ],
    "src": [
-    "r34",
-    "r35",
-    "r36",
-    "r41",
-    "r42"
+    "r57",
+    "r58",
+    "r34"
    ],
-   "note": "점수에는 11/30 정기 업데이트 때 세율 공개 여부와 함께 반영 예정"
+   "note": "반도체 투자 협의 결과가 인상 여부 좌우"
+  }
+ ],
+ "brief": {
+  "asOf": "2026-12-14",
+  "title": "이스라엘 정권 교체·러우 연말 휴전 합의로 긴장 완화, 유가 8월 이후 최저",
+  "lede": "현황: 아이젠코트가 12/10 신임투표(58 대 50)로 총리 취임, 대이란 공격 재개에 신중. 러·우는 연말 휴전 2회와 전쟁 중 최대 규모 포로교환(3,404명)에 합의. 미 의회는 셧다운 피하고 3/19까지 임시예산 통과, 하원은 이란 전쟁 제한 결의 가결. 걸프 해상 공격은 지속되나 브렌트는 $84.77로 8월 이후 최저. 전망: 휴전 이행 여부와 1/10 미·중 관세휴전 만료, 1/25 301조 공청회가 다음 분기점."
+ },
+ "issues": [
+  {
+   "id": "gulf",
+   "rank": 1,
+   "title": "미·이란 전쟁과 호르무즈 봉쇄",
+   "cat": "전쟁·에너지",
+   "region": "me",
+   "countries": [
+    "미국",
+    "이란",
+    "바레인",
+    "사우디",
+    "카타르"
+   ],
+   "trend": "up",
+   "koreaImpact": "높음",
+   "summary": "해상 공격 지속 속 확전 우려 완화, 유가 8월 이후 최저",
+   "outShort": "1월 전 대규모 결정 없을 가능성 높음, 해상 공격은 지속",
+   "now": "미 해상봉쇄와 이란의 걸프 선박 공격 지속(ISW, 12/11 오만 하삽 인근 선박 피격 가능성). IRGC는 연일 유조선 기뢰 피격을 주장하나 CENTCOM은 부인. 다만 이스라엘 새 정부가 대이란 공격 재개에 신중하고 트럼프도 1월 전 주요 결정 계획 없다는 보도, 미 하원의 전쟁 제한 결의 통과로 확전 우려 완화. 이란은 에너지난으로 경제 위축.",
+   "latest": [
+    {
+     "date": "2026-12-13",
+     "text": "IRGC '유조선 3~5척 기뢰 피격' 주장, CENTCOM 부인",
+     "src": [
+      "r81",
+      "r82"
+     ]
+    },
+    {
+     "date": "2026-12-11",
+     "text": "ISW: IRGC 해군, 오만 하삽 북동쪽 선박 공격 가능성. 사우디, 후티 미사일·드론 요격",
+     "src": [
+      "r80"
+     ]
+    },
+    {
+     "date": "2026-12-10",
+     "text": "미 하원, 의회 승인 없는 이란 전쟁 제한 결의 213-208 통과(재인용)",
+     "src": [
+      "r85"
+     ]
+    },
+    {
+     "date": "2026-12-10",
+     "text": "이스라엘 아이젠코트 총리 '대이란 공격 재개 시급성 없음'",
+     "src": [
+      "r79"
+     ]
+    }
+   ],
+   "outlook": [
+    {
+     "text": "12월 중 전면전 재개보다 봉쇄+국지 보복 교착 지속",
+     "likelihood": "가능성 높음",
+     "src": [
+      "r2",
+      "r1",
+      "r29",
+      "r6"
+     ]
+    },
+    {
+     "text": "브렌트 연말까지 $85–100 범위, 공급 회복이 공격 위험 상쇄",
+     "likelihood": "가능성 높음",
+     "src": [
+      "r22",
+      "r24",
+      "r25"
+     ]
+    }
+   ],
+   "scen": [
+    {
+     "name": "교착 지속",
+     "prob": 55,
+     "kind": "base",
+     "desc": "봉쇄 유지, 산발적 기지·선박 공격과 제한 보복 반복"
+    },
+    {
+     "name": "확전",
+     "prob": 25,
+     "kind": "worse",
+     "desc": "봉쇄 돌파 시도·미군 사상자 계기로 대규모 공습 재개"
+    },
+    {
+     "name": "단계적 합의",
+     "prob": 20,
+     "kind": "better",
+     "desc": "봉쇄 부분 해제와 해협 개방 맞교환"
+    }
+   ],
+   "horizon": "12월 말까지",
+   "impact": {
+    "world": [
+     {
+      "text": "호르무즈 통항 전쟁 전 대비 -65%(11/13)",
+      "src": [
+       "s32"
+      ]
+     },
+     {
+      "text": "브렌트(2월물) 12/11 $84.77, 8/7 이후 최저·주간 -7.5%. 확전 우려 완화와 걸프 수출 회복 반영",
+      "src": [
+       "r84",
+       "r85"
+      ]
+     },
+     {
+      "text": "2026년 원유 90% 급등, 국방 재고·에너지 흐름 압박",
+      "src": [
+       "r51"
+      ]
+     }
+    ],
+    "korea": [
+     {
+      "text": "원유·LNG 도입 핵심 경로, 확전 시 에너지 가격 급등 위험",
+      "src": [
+       "r26"
+      ]
+     },
+     {
+      "text": "유가 급락은 원유 도입비·물가 부담 완화 요인",
+      "src": [
+       "r84"
+      ]
+     }
+    ]
+   },
+   "views": [
+    {
+     "src": "r3",
+     "org": "CFR (린지)",
+     "stance": "경고",
+     "text": "미국에 이란을 굴복시킬 좋은 선택지 없음"
+    },
+    {
+     "src": "r2",
+     "org": "Chatham House",
+     "stance": "경고",
+     "text": "봉쇄가 양보로 이어질 가능성 낮아 무력충돌 재개 배제 불가"
+    },
+    {
+     "src": "r4",
+     "org": "Kpler",
+     "stance": "경고",
+     "text": "봉쇄 장기화일수록 이란의 확전 유인 증가"
+    },
+    {
+     "src": "r6",
+     "org": "ISW·AEI",
+     "stance": "신중",
+     "text": "이란은 제한적 공격을 정보전으로 증폭"
+    },
+    {
+     "src": "r1",
+     "org": "CSIS (바이먼)",
+     "stance": "신중",
+     "text": "결말은 승패보다 협상 타결로 수렴할 가능성"
+    },
+    {
+     "src": "r26",
+     "org": "J.P. Morgan AM",
+     "stance": "경고",
+     "text": "협상 결렬 시 2026년형 에너지 충격 재현 가능"
+    },
+    {
+     "src": "r85",
+     "org": "SEB (쉴드롭)",
+     "stance": "신중",
+     "text": "이스라엘의 단독 대이란 공격 위험이 시장을 짓누르던 요인, 새 정부로 완화"
+    }
+   ],
+   "verdict": "기관 다수 판단: 어느 쪽도 결정적 승리 수단이 없어 교착 장기화. 이견: CSIS는 협상 수렴, Kpler·Chatham House는 봉쇄 장기화가 확전 위험을 키운다고 봄. 유가는 공급 과잉으로 지정학 위험을 덜 반영하는 상태.",
+   "next": [
+    {
+     "date": "2027-01-10",
+     "text": "미·중 관세휴전 만료(유가·공급망 변수)"
+    },
+    {
+     "date": "2027-03-19",
+     "text": "미 임시예산 만료, 전쟁 예산 재대치"
+    }
+   ],
+   "status": "유지",
+   "reviewed": "2026-12-14",
+   "opportunity": "카타르 중재 채널 유지, 봉쇄 부분 해제↔해협 개방 맞교환 제안(Chatham House) 존재"
+  },
+  {
+   "id": "tariff",
+   "rank": 2,
+   "title": "미국 301조 과잉생산 관세",
+   "cat": "통상·관세",
+   "region": "am",
+   "countries": [
+    "미국",
+    "중국",
+    "한국",
+    "베트남",
+    "EU·일본·대만"
+   ],
+   "trend": "up",
+   "koreaImpact": "높음",
+   "summary": "한국 15% 유지, 반도체 클러스터 겨냥 25% 인상 경고",
+   "outShort": "15% 유지 가능성 높음, 반도체 투자 협의가 25% 인상 변수",
+   "now": "USTR 301조 과잉생산 관세안: 한국 15%(기존 합의 상한), 협의 불충분 시 25%. 반도체 클러스터·자동차 지원·석유화학 공급과잉 지목. 정부는 판단을 반박하며 15% 상한 방어 방침, 민관 TF 가동. 서면 의견 1/5 마감, 공청회 1/25부터.",
+   "latest": [
+    {
+     "date": "2026-12-01",
+     "text": "산업부 민관 TF 회의. 서면 의견 1/5 마감, 공청회 1/25",
+     "src": [
+      "r75"
+     ]
+    },
+    {
+     "date": "2026-11-26",
+     "text": "산업부, USTR 과잉설비 판단 반박·15% 방어 방침",
+     "src": [
+      "r76"
+     ]
+    },
+    {
+     "date": "2026-11-26",
+     "text": "USTR 관보 공고: 한국 15%, 불충분 시 25%. 호남 반도체 클러스터 명시, 1/25 청문회",
+     "src": [
+      "r57",
+      "r58"
+     ]
+    },
+    {
+     "date": "2026-11-25",
+     "text": "USTR, 14개국 과잉생산 관세 제안. 멕시코·노르웨이 제외",
+     "src": [
+      "r34",
+      "r35"
+     ]
+    }
+   ],
+   "outlook": [
+    {
+     "text": "한국 세율은 한·미 합의 15% 상한 안에서 책정",
+     "likelihood": "가능성 높음",
+     "src": [
+      "r34",
+      "r35",
+      "r36",
+      "r37"
+     ]
+    },
+    {
+     "text": "의견수렴·청문회 거쳐 발효는 1월 이후",
+     "likelihood": "가능성 높음",
+     "src": [
+      "r34"
+     ]
+    }
+   ],
+   "scen": null,
+   "horizon": "1월까지",
+   "impact": {
+    "world": [
+     {
+      "text": "중국 추가 20%로 미·중 관세휴전(1/10 만료) 시험대",
+      "src": [
+       "r35"
+      ]
+     },
+     {
+      "text": "232조·강제노동 관세와는 중첩 적용 안 함",
+      "src": [
+       "r35"
+      ]
+     }
+    ],
+    "korea": [
+     {
+      "text": "세율·대상 품목 미공개로 업종별 부담 불확실",
+      "src": [
+       "r41"
+      ]
+     },
+     {
+      "text": "철강·알루미늄·자동차 제외 시 핵심 수출품 영향 제한(서울경제 보도, 미확정)",
+      "src": [
+       "r42"
+      ]
+     }
+    ]
+   },
+   "views": [
+    {
+     "src": "r36",
+     "org": "USTR",
+     "stance": "강경",
+     "text": "구조적 과잉생산을 불공정 관행으로 규정, 해당국과 협의"
+    },
+    {
+     "src": "r41",
+     "org": "Reuters",
+     "stance": "신중",
+     "text": "세율·면제 미공개, 7월 강제노동 관세가 선례"
+    },
+    {
+     "src": "r42",
+     "org": "서울경제",
+     "stance": "낙관",
+     "text": "한국은 15% 상한 도달 수준, 주력 품목 제외 전망"
+    },
+    {
+     "src": "r57",
+     "org": "USTR (그리어 대표)",
+     "stance": "강경",
+     "text": "한국 반도체 증설은 실제 수요 대응 아닌 구조적 과잉설비 정책"
+    },
+    {
+     "src": "r76",
+     "org": "산업통상자원부 (김정관 장관)",
+     "stance": "신중",
+     "text": "15% 유지만 해도 좋은 결과"
+    }
+   ],
+   "verdict": "한국은 기존 15% 상한 합의 덕에 최악은 피할 전망이나 세율·품목 공개 전까지 불확실. 싱크탱크·IB 분석은 아직 부족해 다음 업데이트에서 보강 예정.",
+   "next": [
+    {
+     "date": "2026-12-14",
+     "text": "G20 마이애미 정상회의"
+    },
+    {
+     "date": "2027-01-05",
+     "text": "301조 서면 의견 마감"
+    },
+    {
+     "date": "2027-01-10",
+     "text": "미·중 관세휴전 만료"
+    },
+    {
+     "date": "2027-01-25",
+     "text": "USTR 공청회"
+    }
+   ],
+   "status": "악화",
+   "reviewed": "2026-12-07"
+  },
+  {
+   "id": "ukraine",
+   "rank": 3,
+   "title": "러·우 전쟁과 평화협상",
+   "cat": "전쟁·외교",
+   "region": "eu",
+   "countries": [
+    "러시아",
+    "우크라이나",
+    "미국",
+    "EU"
+   ],
+   "trend": "down",
+   "koreaImpact": "중간",
+   "summary": "연말 휴전 2회·최대 규모 포로교환(3,404명) 합의",
+   "outShort": "단기 휴전 이행 여부가 관건, 종전 협상은 내년 초",
+   "now": "12/11 러·우가 미 중재로 연말 휴전 2회(12/31~1/2, 1/6~8)와 전쟁 중 최대 규모 포로교환(3,404명, 각 1,702명)에 합의. 교환은 벨라루스에서 12/15~16 잠정. 12/24~26 성탄 휴전도 검토 중. 다만 키이우 차량폭탄, 자포리자 드론 공격으로 25명 이상 사망 등 공격은 계속. 크렘린은 다음 협상을 연내 또는 내년 초로 희망.",
+   "latest": [
+    {
+     "date": "2026-12-11",
+     "text": "트럼프·젤렌스키, 포로 3,404명 교환 확정 발표. 벨라루스서 다음 주 시행",
+     "src": [
+      "r87",
+      "r86"
+     ]
+    },
+    {
+     "date": "2026-12-11",
+     "text": "연말 휴전 2회 합의(12/31~1/2, 1/6~8), 12/24~26 추가 검토",
+     "src": [
+      "r86"
+     ]
+    },
+    {
+     "date": "2026-12-09",
+     "text": "페스코프 '연내 또는 내년 초 협상 재개 희망'",
+     "src": [
+      "r88"
+     ]
+    },
+    {
+     "date": "2026-12-02",
+     "text": "메딘스키 '1,175 대 1,175 준비, 우크라 117명만 선정'. 우크라는 1,500명 이상 송환 추진",
+     "src": [
+      "r77",
+      "r78"
+     ]
+    }
+   ],
+   "outlook": [
+    {
+     "text": "연내 휴전 불성사, 포로교환 등 인도적 조치만 진전",
+     "likelihood": "가능성 높음",
+     "src": [
+      "r16",
+      "r17",
+      "r18",
+      "r19"
+     ]
+    }
+   ],
+   "scen": [
+    {
+     "name": "소모전 지속",
+     "prob": 65,
+     "kind": "base",
+     "desc": "전선 정체, 장거리 타격 교환, 포로교환 이행"
+    },
+    {
+     "name": "보복 공습 확대",
+     "prob": 25,
+     "kind": "worse",
+     "desc": "크림대교 공격 보복 대규모 공습, 협상 중단"
+    },
+    {
+     "name": "휴전 프레임",
+     "prob": 10,
+     "kind": "better",
+     "desc": "미·러·우 휴전 틀 합의"
+    }
+   ],
+   "horizon": "12월 말까지",
+   "impact": {
+    "world": [
+     {
+      "text": "협상이 종전에서 유럽 안보질서 재편 논의로 확대",
+      "src": [
+       "r17"
+      ]
+     },
+     {
+      "text": "독일 총리 \"얄타 방식으론 평화 불가\", 유럽 배제 우려",
+      "src": [
+       "s42"
+      ]
+     }
+    ],
+    "korea": [
+     {
+      "text": "북·러 군사협력 지속, 한국 방산 수출과 곡물·가스 가격에 영향",
+      "src": [
+       "r12"
+      ]
+     }
+    ]
+   },
+   "views": [
+    {
+     "src": "r16",
+     "org": "Carnegie Europe (리크)",
+     "stance": "경고",
+     "text": "러시아의 최대주의 요구가 종전 시도를 가로막음"
+    },
+    {
+     "src": "r17",
+     "org": "Carnegie (바우노프)",
+     "stance": "경고",
+     "text": "푸틴은 협상을 얄타식 유럽 재편 구상과 연결"
+    },
+    {
+     "src": "r8",
+     "org": "CFR (그레이엄)",
+     "stance": "경고",
+     "text": "3자회담 장면이 러시아를 강대국으로 인정해 준 효과"
+    },
+    {
+     "src": "r18",
+     "org": "ISW",
+     "stance": "신중",
+     "text": "전선 변화 없음, 전쟁을 강대국 관계의 일부로 제시"
+    },
+    {
+     "src": "r61",
+     "org": "ISW",
+     "stance": "신중",
+     "text": "우크라 정유시설 타격으로 러 연료 시장 압박, 전선은 정체"
+    }
+   ],
+   "verdict": "싱크탱크 시각은 비관 쪽으로 일치: 러시아 요구가 그대로인 한 연내 휴전은 어려움. 유일한 낙관 신호는 미 특사의 \"진전\" 언급과 포로교환 합의.",
+   "next": [
+    {
+     "date": "2026-12-15",
+     "text": "포로 3,404명 교환(12/15~16 잠정)"
+    },
+    {
+     "date": "2026-12-31",
+     "text": "새해 휴전(~1/2)"
+    },
+    {
+     "date": "2027-01-06",
+     "text": "정교회 성탄 휴전(~1/8)"
+    }
+   ],
+   "status": "개선",
+   "reviewed": "2026-12-14",
+   "opportunity": "연말 휴전이 지켜지면 내년 초 미 중재 종전 협상으로 연결 가능"
+  },
+  {
+   "id": "taiwan",
+   "rank": 4,
+   "title": "대만해협 회색지대 압박과 지방선거",
+   "cat": "군사 긴장·선거",
+   "region": "ea",
+   "countries": [
+    "중국",
+    "대만",
+    "미국",
+    "일본"
+   ],
+   "trend": "flat",
+   "koreaImpact": "높음",
+   "summary": "지방선거 국민당 11 대 민진당 10, 접전 속 압박 지속",
+   "outShort": "관세휴전 중에도 압박 유지·확대 가능성 높음",
+   "now": "11/28 지방선거에서 국민당 11곳, 민진당 10곳 승리로 접전. 6대 직할시는 국민당(타이베이·신베이·타오위안)과 민진당(타이중·타이난·가오슝)이 3곳씩 차지. 2028년 총통선거 구도는 백중. 중국은 해경 순찰·외교 고립 압박 유지.",
+   "latest": [
+    {
+     "date": "2026-12-11",
+     "text": "AEI·ISW: 중국 AI 해킹 도구로 미 정부망 침투 정황, 주하이 에어쇼서 무인체계 과시",
+     "src": [
+      "r89"
+     ]
+    },
+    {
+     "date": "2026-12-10",
+     "text": "대만 행정원 '비핵 가원' 목표 삭제 의결, 원전 재가동 국민투표 반영",
+     "src": [
+      "r90"
+     ]
+    },
+    {
+     "date": "2026-11-28",
+     "text": "지방선거 국민당 11, 민진당 10. 타이베이 장완안(국민당) 재선",
+     "src": [
+      "r54",
+      "r55"
+     ]
+    },
+    {
+     "date": "2026-11-20",
+     "text": "대만 입법원 국방 추경 NT$1,457억(약 46억 달러) 통과",
+     "src": [
+      "r40"
+     ]
+    }
+   ],
+   "outlook": [
+    {
+     "text": "관세휴전 기간(~1/10)에도 해경·회색지대 압박 유지 또는 확대",
+     "likelihood": "가능성 높음",
+     "src": [
+      "r10",
+      "r11",
+      "r15",
+      "r33"
+     ]
+    }
+   ],
+   "scen": [
+    {
+     "name": "관리된 긴장",
+     "prob": 67,
+     "kind": "base",
+     "desc": "관세휴전 유지, 회색지대 압박 수준"
+    },
+    {
+     "name": "압박 고조",
+     "prob": 33,
+     "kind": "worse",
+     "desc": "해경 상시 순찰, 선박 검문·격리 시도"
+    }
+   ],
+   "horizon": "12월 말까지",
+   "scenNote": "동아시아 시나리오(관리된 긴장 60·대만 압박 30·북한 도발 10)에서 대만 항목만 환산",
+   "impact": {
+    "world": [
+     {
+      "text": "반도체 공급망 핵심 지역, 격리·봉쇄 시 세계 공급 충격",
+      "src": [
+       "r11"
+      ]
+     }
+    ],
+    "korea": [
+     {
+      "text": "대만해협 위기 시 한국 반도체·해상 물류 직격",
+      "src": [
+       "r11"
+      ]
+     }
+    ]
+   },
+   "views": [
+    {
+     "src": "r11",
+     "org": "USCC",
+     "stance": "경고",
+     "text": "향후 24개월이 억지의 결정적 시기, 침공보다 격리·봉쇄 위험"
+    },
+    {
+     "src": "r15",
+     "org": "ASPI",
+     "stance": "경고",
+     "text": "중국은 휴전을 틈타 압박 강화, 대가는 미미"
+    },
+    {
+     "src": "r10",
+     "org": "CSIS",
+     "stance": "신중",
+     "text": "압박 지속 증가, 상시 감시와 대응 옵션 권고"
+    },
+    {
+     "src": "r33",
+     "org": "ACLED",
+     "stance": "신중",
+     "text": "대만 동쪽 순찰 상시화로 관할권 주장 정상화 시도"
+    },
+    {
+     "src": "r89",
+     "org": "AEI·ISW",
+     "stance": "경고",
+     "text": "중국의 AI 활용 사이버 공격이 미 핵심 정부 인프라에 점점 효과적"
+    }
+   ],
+   "verdict": "기관 판단 일치: 침공보다 회색지대 압박이 상수. 11/28 지방선거 결과가 중국의 대응 수위를 가늠할 변수.",
+   "next": [
+    {
+     "date": "2027-01-10",
+     "text": "미·중 관세휴전 만료"
+    }
+   ],
+   "status": "잠재",
+   "reviewed": "2026-12-14"
+  },
+  {
+   "id": "bigthree",
+   "rank": 5,
+   "title": "미·중·러 3자 정상외교",
+   "cat": "강대국 외교",
+   "region": "ea",
+   "countries": [
+    "미국",
+    "중국",
+    "러시아"
+   ],
+   "trend": "flat",
+   "koreaImpact": "중간",
+   "summary": "첫 3자회담, 4개항 선언에 그침",
+   "outShort": "한반도·대만 정세 변화 없을 가능성 매우 높음",
+   "now": "11/19 APEC 선전에서 트럼프·시진핑·푸틴 첫 3자회담. 에너지·국제사법·핵전쟁 방지·유엔 개혁 4개항 선언, 구체 합의 없음. 미·중은 무역 위주 논의, 관세휴전은 1/10까지.",
+   "latest": [
+    {
+     "date": "2026-11-19",
+     "text": "3자회담 1시간여, 평화 선언 발표. 우크라이나 미포함",
+     "src": [
+      "r31",
+      "s42"
+     ]
+    },
+    {
+     "date": "2026-11-19",
+     "text": "이재명-푸틴 첫 회동(약 10분), 한반도 긴장 완화 공감",
+     "src": [
+      "r13",
+      "r32"
+     ]
+    }
+   ],
+   "outlook": [
+    {
+     "text": "상징적 선언에 그쳐 한반도·대만 정세 변화 없음",
+     "likelihood": "가능성 매우 높음",
+     "src": [
+      "r8",
+      "r9",
+      "r31",
+      "s43"
+     ]
+    },
+    {
+     "text": "한국의 대러 접근은 제한적 범위에 머묾",
+     "likelihood": "가능성 높음",
+     "src": [
+      "r12",
+      "r13"
+     ]
+    }
+   ],
+   "scen": null,
+   "horizon": "1월까지",
+   "impact": {
+    "world": [
+     {
+      "text": "강대국 3자 구도에 유럽 배제 우려 확산",
+      "src": [
+       "r17"
+      ]
+     }
+    ],
+    "korea": [
+     {
+      "text": "한·러 대화 재개, 다만 주한미군·대유럽 방산수출이 제약",
+      "src": [
+       "r12"
+      ]
+     }
+    ]
+   },
+   "views": [
+    {
+     "src": "r8",
+     "org": "CFR (도시)",
+     "stance": "신중",
+     "text": "실질 성과 거의 없음"
+    },
+    {
+     "src": "r9",
+     "org": "Foreign Policy",
+     "stance": "신중",
+     "text": "사실상 사진 촬영 기회"
+    },
+    {
+     "src": "r17",
+     "org": "Carnegie (바우노프)",
+     "stance": "경고",
+     "text": "얄타식 유럽 질서 재편 시도"
+    },
+    {
+     "src": "r12",
+     "org": "Carnegie (브라운)",
+     "stance": "신중",
+     "text": "한국의 대러 전환에는 한계"
+    }
+   ],
+   "verdict": "대다수 기관이 \"상징에 그침\"으로 평가. 소수 의견(Carnegie)은 강대국 거래로 유럽 질서를 바꾸려는 시도로 경계.",
+   "next": [
+    {
+     "date": "2026-12-14",
+     "text": "G20 마이애미 정상회의"
+    },
+    {
+     "date": "2027-01-10",
+     "text": "미·중 관세휴전 만료"
+    }
+   ],
+   "status": "유지",
+   "reviewed": "2026-11-25"
+  },
+  {
+   "id": "nk",
+   "rank": 6,
+   "title": "북한, 대미 대화 거부와 다극 외교",
+   "cat": "핵·안보",
+   "region": "ea",
+   "countries": [
+    "북한",
+    "미국",
+    "러시아",
+    "한국"
+   ],
+   "trend": "up",
+   "koreaImpact": "높음",
+   "summary": "김정은 첫 중국 국빈방문, 북·중 밀착 과시",
+   "outShort": "북·중·러 연대 강화, 비핵화 의제는 후퇴",
+   "now": "김정은이 12/1~2 베이징을 국빈방문해 시진핑과 회담. 1982년 김일성 이후 북한 지도자 첫 국빈방문. 양측 발표에 핵 문제 언급 없음. 앞서 11/25 핵물질 공장 시찰로 전술핵 확대 지시, 트럼프 회동 제안에는 무응답.",
+   "latest": [
+    {
+     "date": "2026-12-01",
+     "text": "김정은 베이징 국빈방문, 시진핑과 회담. 발표문에 핵 문제 언급 없음",
+     "src": [
+      "r73",
+      "r74"
+     ]
+    },
+    {
+     "date": "2026-11-25",
+     "text": "김정은, 핵물질 생산공장 2곳 시찰. 전술핵 배치 확대·핵무기 증산 지시",
+     "src": [
+      "r56"
+     ]
+    },
+    {
+     "date": "2026-11-23",
+     "text": "김정은, 러시아 등 신임 대사 신임장 직접 접수",
+     "src": [
+      "r48"
+     ]
+    }
+   ],
+   "outlook": [
+    {
+     "text": "북·미 대화 재개는 어렵고 저강도 무기 시험 지속",
+     "likelihood": "가능성 높음",
+     "src": [
+      "r14",
+      "r48"
+     ]
+    }
+   ],
+   "scen": null,
+   "horizon": "연말까지",
+   "impact": {
+    "world": [
+     {
+      "text": "북·러 군사협력이 우크라이나 전쟁과 연동",
+      "src": [
+       "r12"
+      ]
+     }
+    ],
+    "korea": [
+     {
+      "text": "직접 안보 위협, 북·미 대화 공백 장기화",
+      "src": [
+       "r48"
+      ]
+     }
+    ]
+   },
+   "views": [
+    {
+     "src": "r48",
+     "org": "경남대 극동문제연구소 (임을출)",
+     "stance": "신중",
+     "text": "\"다극적 주권 기반 외교\"로의 전환 신호"
+    },
+    {
+     "src": "r14",
+     "org": "Stars and Stripes",
+     "stance": "경고",
+     "text": "무기 시험·사이버 범죄·대러 협력으로 대화 난항"
+    },
+    {
+     "src": "r56",
+     "org": "IAEA (그로시 사무총장)",
+     "stance": "경고",
+     "text": "영변 농축시설 확장은 심각한 우려"
+    },
+    {
+     "src": "r74",
+     "org": "CSIS (시일러)",
+     "stance": "경고",
+     "text": "국빈방문 자체가 북한 핵보유국 기정사실화에 기여"
+    }
+   ],
+   "verdict": "북한은 미국보다 러시아·다극 외교를 우선하는 흐름. 대형 도발 신호는 없으나 대화 동력도 없음.",
+   "next": [],
+   "status": "유지",
+   "reviewed": "2026-12-07"
+  },
+  {
+   "id": "japan",
+   "rank": 7,
+   "title": "중·일 관계 동결",
+   "cat": "외교·안보",
+   "region": "ea",
+   "countries": [
+    "중국",
+    "일본"
+   ],
+   "trend": "flat",
+   "koreaImpact": "중간",
+   "summary": "APEC에서도 정상회담 불발, 1년째 냉각",
+   "outShort": "단기 해빙 신호 없음",
+   "now": "2025년 11월 다카이치 총리의 대만 유사시 자위대 발언 이후 관계 동결 1년. APEC 선전에서 시진핑과 악수만 했을 뿐 공식 회담 없음. 다카이치는 11/18 푸틴과 회담.",
+   "latest": [
+    {
+     "date": "2026-11-19",
+     "text": "APEC에서 시진핑-다카이치 짧은 악수, 회담 없음",
+     "src": [
+      "r47"
+     ]
+    },
+    {
+     "date": "2026-11-18",
+     "text": "다카이치-푸틴 회담",
+     "src": [
+      "r47"
+     ]
+    }
+   ],
+   "outlook": [
+    {
+     "text": "중국은 대만 발언 철회 없이는 관계 복원에 나서지 않을 전망",
+     "likelihood": "가능성 높음",
+     "src": [
+      "r47"
+     ]
+    }
+   ],
+   "scen": null,
+   "horizon": "연말까지",
+   "impact": {
+    "world": [
+     {
+      "text": "2025년 중·일 교역 약 3,040억 달러, 장기 냉각 시 동아시아 공급망 부담",
+      "src": [
+       "r47"
+      ]
+     }
+    ],
+    "korea": [
+     {
+      "text": "한·중·일 협력 틀 정체, 대만 문제에서 한국의 외교 부담 증가",
+      "src": [
+       "r47"
+      ]
+     }
+    ]
+   },
+   "views": [
+    {
+     "src": "r47",
+     "org": "템플대 (제프 킹스턴)",
+     "stance": "신중",
+     "text": "\"대만 발언이 중국을 자극했고 베이징은 물러서지 않는 중\""
+    }
+   ],
+   "verdict": "단일 언론 보도 기반으로 확신도 낮음. 기관 분석 보강 필요.",
+   "next": [],
+   "status": "유지",
+   "reviewed": "2026-11-25"
+  },
+  {
+   "id": "israel",
+   "rank": 8,
+   "title": "이스라엘 정권 교체",
+   "cat": "선거·정권",
+   "region": "me",
+   "countries": [
+    "이스라엘"
+   ],
+   "trend": "flat",
+   "koreaImpact": "낮음",
+   "summary": "아이젠코트 총리 취임, 네타냐후 야당으로",
+   "outShort": "소수 기반 정부, 아랍계 정당 기권 의존으로 불안정",
+   "now": "12/10 크네세트 신임투표 58 대 50(기권 11)으로 아이젠코트 정부 출범, 네타냐후는 야당으로. 라암이 지지하고 조인트리스트가 기권해 절대과반 없이 출범. 아이젠코트는 대이란 공격 재개 시급성이 없다는 입장, 라피드 외무장관은 '적을 주저 없이 공격' 언급.",
+   "latest": [
+    {
+     "date": "2026-12-10",
+     "text": "신임투표 58 대 50(기권 11), 아이젠코트 총리 취임",
+     "src": [
+      "r79"
+     ]
+    },
+    {
+     "date": "2026-12-06",
+     "text": "아이젠코트, 비상정부 구성 발표. 지지 46석 확인, 1주 내 신임투표",
+     "src": [
+      "r68"
+     ]
+    },
+    {
+     "date": "2026-12-01",
+     "text": "아이젠코트, 베넷·라피드 등과 연정 합의",
+     "src": [
+      "r69"
+     ]
+    }
+   ],
+   "outlook": [
+    {
+     "text": "12/6 시한(14일 연장 가능) 내 61석 확보는 불확실, 실패 시 네타냐후에 기회 또는 90일 내 재선거",
+     "likelihood": "반반",
+     "src": [
+      "r45",
+      "r46"
+     ]
+    }
+   ],
+   "scen": null,
+   "horizon": "12월",
+   "impact": {
+    "world": [
+     {
+      "text": "차기 정부 성향이 가자·이란 정책 방향 좌우",
+      "src": [
+       "r46"
+      ]
+     }
+    ],
+    "korea": [
+     {
+      "text": "직접 영향 제한적, 중동 정세 변수",
+      "src": [
+       "r46"
+      ]
+     }
+    ]
+   },
+   "views": [
+    {
+     "src": "r45",
+     "org": "Al Jazeera·Reuters",
+     "stance": "신중",
+     "text": "민주당(8석) 협상 중단, 리쿠드와 대연정 논의 병행"
+    }
+   ],
+   "verdict": "언론 보도 기반. 정권 교체 여부가 중동 전쟁 대응에 영향을 줄 수 있는 변수.",
+   "next": [],
+   "status": "개선",
+   "reviewed": "2026-12-14",
+   "opportunity": "새 정부의 가자·이란 정책 재조정 여지"
+  }
+ ],
+ "countryView": [
+  {
+   "region": "ea",
+   "countries": [
+    {
+     "name": "중국",
+     "trend": "flat",
+     "line": "김정은 국빈 초청으로 북·중 관계 '새 역사 시기' 선언. 미국과는 관세휴전 관리.",
+     "src": [
+      "r73",
+      "r8"
+     ],
+     "issues": [
+      "bigthree",
+      "taiwan",
+      "japan",
+      "tariff"
+     ]
+    },
+    {
+     "name": "대만",
+     "trend": "flat",
+     "line": "원전 재가동 국민투표 반영해 '비핵 가원' 목표 삭제. 지방선거 접전 후 정국 재편.",
+     "src": [
+      "r90",
+      "r55"
+     ],
+     "issues": [
+      "taiwan"
+     ]
+    },
+    {
+     "name": "북한",
+     "trend": "up",
+     "line": "김정은 첫 중국 국빈방문(12/1~2), 핵 언급 없이 북·중 밀착. 전술핵 확대 지시.",
+     "src": [
+      "r73",
+      "r74",
+      "r56"
+     ],
+     "issues": [
+      "nk"
+     ]
+    },
+    {
+     "name": "일본",
+     "trend": "flat",
+     "line": "대중 관계 1년째 동결, 푸틴과 회담. 301조 관세는 15% 상한 적용 방침.",
+     "src": [
+      "r47",
+      "r34"
+     ],
+     "issues": [
+      "japan",
+      "tariff"
+     ]
+    }
+   ]
+  },
+  {
+   "region": "me",
+   "countries": [
+    {
+     "name": "이란",
+     "trend": "up",
+     "line": "해상 공격·기뢰 피격 주장 지속, 에너지난으로 경제 위축(GDP -5% 발언).",
+     "src": [
+      "r80",
+      "r82"
+     ],
+     "issues": [
+      "gulf"
+     ]
+    },
+    {
+     "name": "이스라엘",
+     "trend": "down",
+     "line": "아이젠코트 총리 취임(신임 58 대 50), 대이란 공격 재개에 신중. 소수 기반 정부.",
+     "src": [
+      "r79"
+     ],
+     "issues": [
+      "israel"
+     ]
+    },
+    {
+     "name": "사우디·걸프",
+     "trend": "up",
+     "line": "후티의 사우디 정유시설 타격 주장, 쿠웨이트 공격으로 이탈리아인 2명 사망.",
+     "src": [
+      "r66",
+      "r62"
+     ],
+     "issues": [
+      "gulf"
+     ]
+    }
+   ]
+  },
+  {
+   "region": "eu",
+   "countries": [
+    {
+     "name": "러시아",
+     "trend": "down",
+     "line": "연말 휴전 2회·포로 3,404명 교환 합의. 협상 재개는 내년 초 희망.",
+     "src": [
+      "r86",
+      "r88"
+     ],
+     "issues": [
+      "ukraine",
+      "bigthree"
+     ]
+    },
+    {
+     "name": "우크라이나",
+     "trend": "down",
+     "line": "최대 규모 포로교환·연말 휴전 합의. 공격으로 민간 피해는 지속.",
+     "src": [
+      "r87",
+      "r86"
+     ],
+     "issues": [
+      "ukraine"
+     ]
+    },
+    {
+     "name": "EU·독일",
+     "trend": "flat",
+     "line": "얄타식 3자 구도 경계. 스페인 11/29 조기총선 초반 개표 PP+Vox 과반 상회(최종 미확정).",
+     "src": [
+      "s42",
+      "r67"
+     ],
+     "issues": [
+      "ukraine",
+      "tariff"
+     ]
+    }
+   ]
+  },
+  {
+   "region": "am",
+   "countries": [
+    {
+     "name": "미국",
+     "trend": "up",
+     "line": "임시예산(3/19까지) 서명으로 셧다운 회피, 하원 이란 전쟁 제한 결의. 301조 관세 1/25 공청회.",
+     "src": [
+      "r83",
+      "r85",
+      "r75"
+     ],
+     "issues": [
+      "gulf",
+      "tariff",
+      "bigthree"
+     ]
+    }
+   ]
+  }
+ ],
+ "statusDefs": [
+  {
+   "s": "악화",
+   "icon": "▲",
+   "def": "지난 1~2주 사이 일회성 사건이 아닌 지속적 악화 확인"
+  },
+  {
+   "s": "유지",
+   "icon": "■",
+   "def": "전반적 수준 변화 없음. 안정을 뜻하지는 않음"
+  },
+  {
+   "s": "개선",
+   "icon": "▼",
+   "def": "의미 있는 긴장 완화 확인. 종결을 뜻하지는 않음"
+  },
+  {
+   "s": "잠재",
+   "icon": "◇",
+   "def": "무력충돌 전 단계로 위기 가능성을 감시하는 이슈"
+  }
+ ],
+ "impactDefs": [
+  {
+   "k": "높음",
+   "def": "한국 안보·에너지·주력 수출에 직접 영향"
+  },
+  {
+   "k": "중간",
+   "def": "공급망·외교·금융시장 경로로 간접 영향"
+  },
+  {
+   "k": "낮음",
+   "def": "직접 경로 제한적, 중동·세계 정세 변수로 주시"
+  }
+ ],
+ "redHerrings": [
+  {
+   "title": "미·중·러 3자회담이 새 국제질서(신얄타)를 연다",
+   "claim": "강대국 3자 정상회담으로 세력권 분할·질서 재편이 시작된다는 시각",
+   "verdict": "기관 다수는 \"실질 성과 거의 없음\"으로 평가. 공동선언은 원칙 수준, 우크라이나·대만 관련 합의 없음. 다만 Carnegie는 러시아가 이를 유럽 재편 논의로 끌고 가려 한다고 경고하므로 추이는 주시.",
+   "src": [
+    "r8",
+    "r9",
+    "r31",
+    "r17"
+   ]
+  },
+  {
+   "title": "호르무즈 기뢰 피격 주장 → 유가 급등",
+   "claim": "IRGC의 유조선 기뢰 피격 주장으로 유가가 다시 $100을 넘을 것이라는 우려",
+   "verdict": "IRGC 기뢰 피격 주장만으로는 시장 반응 제한적. 다만 11/27 후티의 사우디 정유시설 타격 주장과 현물 수급 경색으로 브렌트(1월물)가 주간 3% 반등해 $95대. 확인된 대형 피격 시 판단 변경.",
+   "src": [
+    "r22",
+    "r39",
+    "r44",
+    "r63",
+    "r66"
+   ]
   }
  ]
 }
